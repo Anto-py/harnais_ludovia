@@ -814,9 +814,10 @@ window.MONTAGE = [
    {
     "id": "13.10",
     "texte": [
-     "<strong>À vous.</strong> Téléchargez le dossier de la skill <code>conception_numerique</code>, que vous venez de découvrir. Décompressez-le et glissez-le dans <code>1.depot/</code>, votre boîte aux lettres. Puis dites à l'agent : « intègre la skill que j'ai déposée dans 1.depot/ »."
+     "<strong>À vous.</strong> Téléchargez le dossier de la skill <code>conception_numerique</code>, que vous venez de découvrir. Décompressez-le et glissez-le dans <code>1.depot/</code>, votre boîte aux lettres.",
+     "Une skill, quelqu'un l'a écrite. Avant de l'intégrer, demandez à l'agent de l'examiner. Dites-lui : « analyse cette skill avant de l'intégrer : à quoi sert-elle, est-elle sûre (ce qu'elle lit, ce qu'elle écrit, ce qu'elle lance, ce qu'elle envoie au dehors), et comment s'intégrerait-elle harmonieusement dans mon harnais ? » Lisez sa réponse. Si elle vous convient, dites-lui : « intègre la skill que j'ai déposée dans 1.depot/ »."
     ],
-    "ecran": "Bande « À vous » : un bouton jaune, qui livre le dossier de la skill en une archive que la page fabrique ; la phrase à dire à l'agent dans un bloc à copier ; une case à cocher. Dans le dossier, `1.depot/` porte un filet orange. Cochée, la case trace la barre de croupière sur le cheval du coin. Compteur : 5 pièces sur 6."
+    "ecran": "Bande « À vous » : un bouton jaune, qui livre le dossier de la skill en une archive que la page fabrique ; les deux phrases à dire à l'agent dans deux blocs à copier ; une case à cocher. Dans le dossier, `1.depot/` porte un filet orange. Cochée, la case trace la barre de croupière sur le cheval du coin. Compteur : 5 pièces sur 6."
    }
   ]
  },
